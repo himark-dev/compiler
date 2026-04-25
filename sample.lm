@@ -1,0 +1,5 @@
+[inline, ai(prompt="make the function return 334532452345234")]
+fn function() {
+    return 100
+}
+
